@@ -5,10 +5,10 @@
   color-scheme: light;
 
   /* ── MPT brand ────────────────────────────────── */
-  --accent: #990000;
-  --accent-strong: #7a0000;
-  --accent-soft: #f6e7e7;
-  --accent-border: rgba(153, 0, 0, 0.2);
+  --accent: #6d28d9;
+  --accent-strong: #4c1d95;
+  --accent-soft: #ede9fe;
+  --accent-border: rgba(109, 40, 217, 0.24);
   --brand-blue: #000666;
   --brand-blue-mid: #1a237e;
   --brand-blue-soft: #bdc2ff;

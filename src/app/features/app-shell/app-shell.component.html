@@ -7,7 +7,12 @@
   ></app-shell-sidebar>
 
   <div class="workspace">
-    <app-shell-topbar></app-shell-topbar>
+    <app-shell-topbar
+      [nome]="userName()"
+      [userInitials]="userInitials()"
+      [regionalLabel]="regionalLabel()"
+      (logoutClicked)="logout()"
+    ></app-shell-topbar>
     <main class="workspace__main">
       <router-outlet></router-outlet>
     </main>

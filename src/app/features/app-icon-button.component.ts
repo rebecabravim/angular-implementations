@@ -6,7 +6,7 @@ import {
 } from '@angular/core';
 
 @Component({
-  selector: 'app-shell-icon-button',
+  selector: 'app-icon-button',
   standalone: true,
   imports: [],
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -29,8 +29,8 @@ import {
       justify-content: center;
       border: 1px solid var(--line);
       border-radius: 8px;
-      background: var(--surface);
-      color: var(--text);
+      background: var(--accent);
+      color: #ffffff;
       cursor: pointer;
       transition:
         background 0.15s ease,
@@ -39,9 +39,9 @@ import {
     }
 
     .icon-button:hover:not(:disabled) {
-      background: var(--surface-muted);
+      background: var(--accent-strong);
       border-color: var(--accent-border);
-      color: var(--accent);
+      color: #ffffff;
     }
 
     .icon-button:disabled {
@@ -54,7 +54,7 @@ import {
     }
   `,
 })
-export class AppShellIconButtonComponent {
+export class AppIconButtonComponent {
   readonly icon = input.required<string>();
   readonly disabled = input<boolean>(false);
   readonly clicked = output<MouseEvent>();

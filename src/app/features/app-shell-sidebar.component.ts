@@ -5,18 +5,18 @@ import {
   output,
 } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
-import { AppShellIconButtonComponent } from './app-shell-icon-button.component';
+import { AppIconButtonComponent } from './app-icon-button.component';
 import { AppShellNavItem } from './app-shell/app-shell-nav-item.model';
 
 @Component({
   selector: 'app-shell-sidebar',
   standalone: true,
-  imports: [AppShellIconButtonComponent, RouterLink, RouterLinkActive],
+  imports: [AppIconButtonComponent, RouterLink, RouterLinkActive],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <aside class="sidebar" [class.sidebar--collapsed]="collapsed()">
       <div class="sidebar_header">
-        <app-shell-icon-button icon="menu" (clicked)="toggleClicked.emit()" />
+        <app-icon-button icon="menu" (clicked)="toggleClicked.emit()" />
 
         @if (!collapsed()) {
           <div>
