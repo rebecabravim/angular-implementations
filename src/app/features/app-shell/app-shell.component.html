@@ -1,0 +1,15 @@
+<div class="shell">
+  <app-shell-sidebar
+    [items]="navItems"
+    [collapsed]="isSidebarCollapsed()"
+    (toggleClicked)="toggleSidebar()"
+    (requestExpand)="expandSidebar()"
+  ></app-shell-sidebar>
+
+  <div class="workspace">
+    <app-shell-topbar></app-shell-topbar>
+    <main class="workspace__main">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+</div>
