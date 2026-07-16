@@ -1,5 +1,9 @@
 # Angular Implementations
 
+## DESCRIPTION
+Repository of Angular implementations learned through hands-on project experience.
+
+## Angular version
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.4.
 
 ## Development server
